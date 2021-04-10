@@ -1,0 +1,1 @@
+5 defectos reportados en el sistema de registro de incidencias.
