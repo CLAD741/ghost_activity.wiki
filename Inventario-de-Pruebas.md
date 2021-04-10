@@ -1,0 +1,1 @@
+Inventario de pruebas en el formato proporcionado. Mínimo 2 escenarios por funcionalidad descrita con toda la información del formato
