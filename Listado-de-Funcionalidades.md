@@ -1,0 +1,1 @@
+A continuación la Lista de Funcionalidades de Ghost
