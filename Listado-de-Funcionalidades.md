@@ -7,7 +7,7 @@ A continuación la Lista de Funcionalidades de Ghost
 | FU003 | Registrar usuario | Como usuario quiero registrarme en Ghost para obtener los beneficios de tener cuenta.  | 
 | FU004 | Iniciar Sesión   | Como usuario quiero iniciar sesión en Ghost  para interactuar con las funcionalidades premium. | 
 | FU005 | Registrar miembro | Como usuario quiero registrar un miembro nuevo para que pueda disfrutar los beneficios de ghost.| 
-| FU006 | Publicar post| Como usuario quiero crear un nuevo post para compartir conocimiento a los miembros de la comunidad.| 
+| FU006 | Crear post| Como usuario quiero crear un nuevo post para compartir conocimiento a los miembros de la comunidad.| 
 | FU007 | Buscar post por título | Como usuario quiero buscar por título para encontrar una publicación mía facilmente.| 
 | FU008 | Crear tag | Como usuario quiero crear un tag para categorizar mis publicaciones y asociarlo a una temática de discusión. | 
 | FU009 | Editar diseño de email | Como usuario quiero modificar mis plantillas de correo para que los correos recibidos por la comunidad generen una buena experiencia.| 
