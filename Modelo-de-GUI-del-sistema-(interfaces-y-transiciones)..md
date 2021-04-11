@@ -1,1 +1,1 @@
-Modelo de GUI del sistema (interfaces y transiciones).
+📐Modelo de GUI del sistema (interfaces y transiciones).
