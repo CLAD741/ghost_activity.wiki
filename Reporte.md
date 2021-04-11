@@ -1,1 +1,1 @@
-🧾 en formato PDF que incluye toda la información anterior o tiene enlaces al respectivo archivo.
+🧾 En este archivo esta disponible el reporte con todos los enlaces requeridos. [Visualizar aquí](https://drive.google.com/file/d/1QOHuXp3ZBaP0uu041YbCNxpXHyKRwUtA/view?usp=sharing)
