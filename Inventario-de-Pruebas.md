@@ -1,23 +1,2 @@
-Inventario de pruebas en el formato proporcionado. Mínimo 2 escenarios por funcionalidad descrita con toda la información del formato
+Puede encontrar el inventario de pruebas en este [https://drive.google.com/file/d/18q5pgMqRlgNN_84PGk2yQ8E2G3xvEU5E/view?usp=sharing](enlace). 
 
-| PE001 | 10/4/2021 | Cristian | FU001 | Funcional | Positivo | Listar artículos                       | https://web.microsoftstream.com/video/959f85db-8bdb-4a65-b84c-00c73b6e63bf |                     |
-|-------|-----------|----------|-------|-----------|----------|----------------------------------------|----------------------------------------------------------------------------|---------------------|
-| PE002 | 10/4/2021 | Cristian | FU001 | Funcional | Positivo | Listar artículos nuevos en preview     | https://web.microsoftstream.com/video/770fc586-3fa3-4b6b-a999-fb34fff40610 |                     |
-| PE003 | 10/4/2021 | Cristian | FU002 | Funcional | Positivo | Ver artículo seleccionado              | https://web.microsoftstream.com/video/caca37ff-ed7e-4ad9-b8a1-605df727ffc1 |                     |
-| PE004 | 10/4/2021 | Cristian | FU002 | Funcional | Positivo | Ver artículo nuevo en preview          | https://web.microsoftstream.com/video/e7789433-f225-48bb-8d0e-b37ef33f151e |                     |
-| PE005 | 10/4/2021 | Cristian | FU003 | Funcional | Negativo | Registrar usuario con campos vacíos    | https://web.microsoftstream.com/video/dc32a5cd-3d84-48ce-aee0-198c15a11c55 |                     |
-| PE006 | 10/4/2021 | Cristian | FU003 | Funcional | Positivo | Registrar usuario                      | https://web.microsoftstream.com/video/2d50b5dd-49b0-43b0-99bc-24766f48b591 | IN001-nollegacorreo |
-| PE007 | 10/4/2021 | Cristian | FU004 | Funcional | Negativo | Iniciar Sesión con campos vacíos       | https://web.microsoftstream.com/video/11ad021f-5e86-4a14-8eeb-bf49e0557455 |                     |
-| PE008 | 10/4/2021 | Cristian | FU004 | Funcional | Positivo | Iniciar Sesión                         | https://web.microsoftstream.com/video/18956f62-3f6f-4ed7-8674-b7b96b28b7f0 | IN002-nologin       |
-| PE009 | 10/4/2021 | Cristian | FU005 | Funcional | Negativo | Registrar Miembro con campos vacíos    | https://web.microsoftstream.com/video/4c9701f8-853b-41da-945d-650316dfba97 |                     |
-| PE010 | 10/4/2021 | Cristian | FU005 | Funcional | Negativo | Registrar Miembro con correo existente | https://web.microsoftstream.com/video/738e205f-7999-4858-908b-9ca1ae7bbcfa |                     |
-| PE011 | 10/4/2021 | Cristian | FU006 | Funcional | Negativo | Publicar post con campos vacíos        | https://web.microsoftstream.com/video/4ae56a8d-abe1-4c6e-9afb-f9816a3cb40a | IN003-nonotifica    |
-| PE012 | 10/4/2021 | Cristian | FU006 | Funcional | Positivo | Publicar post                          | https://web.microsoftstream.com/video/bee779b7-a061-42f5-a445-d9d6aacd0d27 |                     |
-| PE013 | 10/4/2021 | Cristian | FU007 | Funcional | Negativo | Buscar post por título inexistente     | https://web.microsoftstream.com/video/eb0b5a95-8ffd-4848-a401-9a975b1717ca |                     |
-| PE014 | 10/4/2021 | Cristian | FU007 | Funcional | Positivo | Buscar post por título existente       | https://web.microsoftstream.com/video/d8d5643c-0b7a-4654-993c-3eeccde7c4ff | IN004-noabre        |
-| PE015 | 10/4/2021 | Cristian | FU008 | Funcional | Negativo | Crear tag campos vacíos                | https://web.microsoftstream.com/video/15c5d5d1-2e79-4be5-b7d7-2066a38e2712 |                     |
-| PE016 | 10/4/2021 | Cristian | FU008 | Funcional | Positivo | Crear tag                              | https://web.microsoftstream.com/video/f97e23ce-8267-4946-b241-783427487c34 |                     |
-| PE017 | 10/4/2021 | Cristian | FU009 | Funcional | Positivo | Editar diseño de email                 | https://web.microsoftstream.com/video/e502e374-9b0a-4a60-8011-8c796d46eede | IN005-NoEdita       |
-| PE018 | 10/4/2021 | Cristian | FU009 | Funcional | Positivo | Añadir footer al email                 | https://web.microsoftstream.com/video/94679d33-b8fd-4abc-a3ac-d212cf52909a |                     |
-| PE019 | 10/4/2021 | Cristian | FU010 | Funcional | Negativo | Editar perfil con campos vacíos        | https://web.microsoftstream.com/video/dc31928a-77db-4922-adeb-75c428ca3922 |                     |
-| PE020 | 10/4/2021 | Cristian | FU010 | Funcional | Positivo | Editar perfil                          | https://web.microsoftstream.com/video/3144e0a1-3195-4615-ad71-18319807e9ad |                     |
