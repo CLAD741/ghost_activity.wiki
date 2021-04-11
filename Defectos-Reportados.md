@@ -1,4 +1,4 @@
-🔧5 defectos reportados en el sistema de registro de incidencias.
+### 🔧5 defectos reportados en el sistema de registro de incidencias.
 
 | Identificador          |Funcionalidad| Nombre       | Enlace  |
 |------------------------|-------------|--------------|-----------------|
