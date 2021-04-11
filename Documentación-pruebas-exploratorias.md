@@ -1,4 +1,4 @@
-### 🎬 Enlaces documentación visual (Para ver los vídeos es necesario esta loggeado con la cuenta Uniandes)
+### 🎬 Enlaces documentación visual (Para ver los vídeos es necesario estar loggeado con la cuenta Uniandes)
 
 | Identificador de la prueba | Nombre del escenario                   | Enlace a video de la prueba                                                |
 |----------------------------|----------------------------------------|----------------------------------------------------------------------------|
