@@ -1,4 +1,4 @@
-A continuación la Lista de Funcionalidades de Ghost
+📋 A continuación la Lista de Funcionalidades de Ghost
 
 | Identificador          | Nombre       | Descripción     |
 |------------------------|--------------|-----------------|
