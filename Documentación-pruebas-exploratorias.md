@@ -1,4 +1,4 @@
-### Enlaces documentación visual
+### Enlaces documentación visual 🎬
 
 | Identificador de la prueba | Nombre del escenario                   | Enlace a video de la prueba                                                |
 |----------------------------|----------------------------------------|----------------------------------------------------------------------------|
