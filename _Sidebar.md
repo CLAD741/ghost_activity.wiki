@@ -3,7 +3,7 @@
 
 * [Listado de funcionalidades](https://github.com/CLAD741/ghost_activity/wiki/Listado-de-Funcionalidades)
 * [Inventario de pruebas](https://github.com/CLAD741/ghost_activity/wiki/Inventario-de-Pruebas)
-* [Documentación P.E.](www.google.com)
+* [Documentación P.E.](https://github.com/CLAD741/ghost_activity/wiki/Documentaci%C3%B3n-pruebas-exploratorias)
 * [5 Defectos reportados](https://github.com/CLAD741/ghost_activity/wiki/Defectos-Reportados)
 * [Modelo de GUI del sistema](www.google.com)
 * [Modelo de dominio](www.google.com)
