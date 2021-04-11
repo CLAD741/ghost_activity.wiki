@@ -6,4 +6,4 @@
 * [Documentación P.E.](https://github.com/CLAD741/ghost_activity/wiki/Documentaci%C3%B3n-pruebas-exploratorias)
 * [5 Defectos reportados](https://github.com/CLAD741/ghost_activity/wiki/Defectos-Reportados)
 * [Modelo de GUI del sistema](www.google.com)
-* [Modelo de dominio](www.google.com)
+* [Modelo de dominio](https://github.com/CLAD741/ghost_activity/wiki/Modelo-de-dominio-(tipos-de-datos,-entidades).)
