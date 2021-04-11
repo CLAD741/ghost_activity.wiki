@@ -7,3 +7,4 @@
 * [5 Defectos reportados](https://github.com/CLAD741/ghost_activity/wiki/Defectos-Reportados)
 * [Modelo de GUI del sistema](https://github.com/CLAD741/ghost_activity/wiki/Modelo-de-GUI-del-sistema-(interfaces-y-transiciones).)
 * [Modelo de dominio](https://github.com/CLAD741/ghost_activity/wiki/Modelo-de-dominio-(tipos-de-datos,-entidades).)
+* [Reporte](https://github.com/CLAD741/ghost_activity/wiki/Reporte)
