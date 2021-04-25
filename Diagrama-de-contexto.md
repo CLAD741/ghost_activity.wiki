@@ -1,0 +1,1 @@
+![DiagramaContextoGhost](https://user-images.githubusercontent.com/48727457/116011236-8ad35200-a5e9-11eb-8cc5-ce6176552d4c.PNG)
