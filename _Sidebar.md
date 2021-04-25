@@ -11,4 +11,4 @@
 
 ### Semana 3
 * [Diagrama de Contexto](https://github.com/CLAD741/ghost_activity/wiki/Diagrama-de-contexto)
-* [Diagrama de Arquitectura]
+* [Diagrama de Arquitectura](https://github.com/CLAD741/ghost_activity/wiki/Diagrama-de-Arquitectura)
